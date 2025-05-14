@@ -36,3 +36,7 @@ It is created like this:
 
 ### ImageIcon: Creating Images
 
+ImageIcon is the implementation of an image in Java UI. It can be created with the following:
+
+`ImageIcon image = new ImageIcon("PATH");`, where "PATH" is a String that represents a file path to the image.
+Example: `./imgs/die_image_one.png` would create an image from the file die_image_one.png in the imgs/ directory.
