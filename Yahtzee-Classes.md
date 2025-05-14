@@ -17,3 +17,5 @@ addToScore(); // adds to score
 
 **Round**
 
+Methods:
+startTurn();
